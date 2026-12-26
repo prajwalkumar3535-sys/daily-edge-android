@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>The Daily Edge</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/theme-boot.js"></script>
+</head>
+<body>
+<div id="app">
+
+  <header class="appbar">
+    <div class="brand">
+      <span class="tagline">daily habit ledger</span>
+      <h1>The Daily Edge</h1>
+    </div>
+    <div class="bar-actions">
+      <button class="ibtn" id="themeBtn" data-act="theme-toggle" aria-label="Switch light or dark theme"></button>
+      <button class="ibtn" id="settingsBtn" data-act="open-settings" aria-label="Settings and backup"></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="banner"></div>
+
+    <section class="view active" id="view-track">
+      <div id="trackTop"></div>
+      <div class="searchbox"><input type="search" id="searchHabit" placeholder="Search habits…" autocomplete="off" enterkeyhint="search"></div>
+      <div id="trackBody"></div>
+    </section>
+
+    <section class="view" id="view-calendar"></section>
+    <section class="view" id="view-stats"></section>
+    <section class="view" id="view-journal"></section>
+
+    <section class="view" id="view-habits">
+      <div id="habitList"></div>
+      <div class="panel" id="addPanel">
+        <span class="eyebrow">new habit</span>
+        <h2 class="ptitle">Add a habit</h2>
+        <div id="addForm"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-settings"></section>
+  </main>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Main navigation"></nav>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="sheetRoot"></div>
+<input type="file" id="fileInput" accept="*/*" hidden>
+
+<script src="js/vendor/capacitor.js"></script>
+<script src="js/vendor/chart.umd.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
